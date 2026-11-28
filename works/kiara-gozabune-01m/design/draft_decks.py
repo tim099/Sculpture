@@ -194,19 +194,20 @@ def build(plan, probe=None):
                     main[x, y, 26] = C_TATAMI
 
     # ── 3. 二層屋形「御座の間」＋迴廊＋入母屋屋頂 (level=2, walk_z=49, z=48 地板, z=47 樑) ──
-    # 下層屋頂/二層地板平台 x=60..146, y=53..97（前出陽台至 x=145）
+    # 下層屋頂/二層地板平台延伸至 x=56..148, y=53..97（前後與一層屋形外牆 x0_1..x1_1 完全切齊，消除前後頂端縫隙）
     # 樓梯井（upper-ladder 貫穿處）：x=114..135, y=72..78
-    for x in range(60, 147):
-        for y in range(53, 98):
+    ux0, ux1 = (60, 146) if (probe and probe.get('upper_shrink_test')) else (x0_1, x1_1)
+    for x in range(ux0, ux1 + 1):
+        for y in range(y0_1, y1_1 + 1):
             if 114 <= x <= 135 and 72 <= y <= 78:
                 continue
             upper[x, y, 48] = C_TATAMI if (68 <= x <= 134 and 60 <= y <= 90 and abs(y - yc) > 4) else plank_color(x, y)
-            if x % 6 == 0 or x in (60, 146) or y in (53, 97):
+            if x % 6 == 0 or x in (ux0, ux1) or y in (y0_1, y1_1):
                 upper[x, y, 47] = C_BEAM
-    # 二層迴廊黑漆欄干（y=53, 97 與前後緣，留前階出口與對稱美感）
-    for x in range(60, 147):
-        for y in range(53, 98):
-            if x in (60, 146) or y in (53, 97):
+    # 二層迴廊黑漆欄干（y=53, 97 與前後緣 x=ux0, ux1）
+    for x in range(ux0, ux1 + 1):
+        for y in range(y0_1, y1_1 + 1):
+            if x in (ux0, ux1) or y in (y0_1, y1_1):
                 for z in (49, 50, 51):
                     if z == 50 and (x + y) % 3 != 0:
                         continue
@@ -367,6 +368,92 @@ def check_walkback(hull_occ, hold, main, upper, ladders, drop_upper=False):
     }
 
 
+def check_yakata_enclosure(hull_occ, hold, main, upper, ladders):
+    """檢查一層與二層屋形頂板／屋簷與牆頂接縫，確保前後左右皆無垂直或水平透天縫隙。"""
+    S = hull_occ | (hold > 0) | (main > 0) | (upper > 0) | (ladders > 0)
+
+    # 一層屋形：x=56..148, y=53..97, 牆高 z=27..46, 頂板／樑 z=47..48（扣除外梯井 114..135, 72..78）
+    ceil_1f_gaps = []
+    for x in range(56, 149):
+        for y in range(53, 98):
+            if 114 <= x <= 135 and 72 <= y <= 78:
+                continue
+            if not S[x, y, 47:50].any():
+                ceil_1f_gaps.append((x, y))
+
+    perim_1f_holes = {}
+    for z in range(44, 49):
+        holes = 0
+        for x in range(56, 149):
+            for y in range(53, 98):
+                if (x in (56, 148) or y in (53, 97)) and not S[x, y, z]:
+                    holes += 1
+        perim_1f_holes[f'z{z}'] = holes
+
+    # 二層屋形：x=66..136, y=58..92, 牆高 z=49..68, 大屋頂 z=68..78
+    roof_2f_gaps = 0
+    for x in range(66, 137):
+        for y in range(58, 93):
+            if not S[x, y, 67:80].any():
+                roof_2f_gaps += 1
+
+    perim_2f_holes = {}
+    for z in range(65, 70):
+        holes = 0
+        for x in range(66, 137):
+            for y in range(58, 93):
+                if (x in (66, 136) or y in (58, 92)) and not S[x, y, z]:
+                    holes += 1
+        perim_2f_holes[f'z{z}'] = holes
+
+    # 6-連通外天洪泛測試
+    # A) 一層頂部：暫封合法樓梯井開口 (114..135, 72..78 @ z=48)，檢查 z=44..80 外天是否能滲入一層頂部室內 x=57..147,y=54..96,z=44..47
+    sky_1f = S[:, :, 44:81].copy()
+    sky_1f[114:136, 72:79, 48 - 44] = True
+    free_1f = ~sky_1f
+    seed_1f = np.zeros_like(free_1f)
+    seed_1f[:, :, -1] = free_1f[:, :, -1]
+    seed_1f[0, :, :] |= free_1f[0, :, :]
+    seed_1f[-1, :, :] |= free_1f[-1, :, :]
+    seed_1f[:, 0, :] |= free_1f[:, 0, :]
+    seed_1f[:, -1, :] |= free_1f[:, -1, :]
+    reach_1f = ndimage.binary_propagation(seed_1f, mask=free_1f)
+    leak_1f_top = reach_1f[57:148, 54:97, 0:4]   # world z 44..47
+
+    # B) 二層屋頂：於門楣之上 (z=65..80) 檢查外天是否能穿過屋頂滲入二層天花室內 x=67..135,y=59..91,z=65..67（簷口 z=68 以下）
+    sky_2f = S[:, :, 65:81]
+    free_2f = ~sky_2f
+    seed_2f = np.zeros_like(free_2f)
+    seed_2f[:, :, -1] = free_2f[:, :, -1]
+    seed_2f[0, :, :] |= free_2f[0, :, :]
+    seed_2f[-1, :, :] |= free_2f[-1, :, :]
+    seed_2f[:, 0, :] |= free_2f[:, 0, :]
+    seed_2f[:, -1, :] |= free_2f[:, -1, :]
+    reach_2f = ndimage.binary_propagation(seed_2f, mask=free_2f)
+    leak_2f_top = reach_2f[67:136, 59:92, 0:3]   # world z 65..67
+
+    aft_gaps = [p for p in ceil_1f_gaps if p[0] < 60]
+    front_gaps = [p for p in ceil_1f_gaps if p[0] > 146]
+    return {
+        '1f_ceiling_gaps_total': len(ceil_1f_gaps),
+        '1f_ceiling_gaps_aft': len(aft_gaps),
+        '1f_ceiling_gaps_front': len(front_gaps),
+        '1f_top_perimeter_holes': perim_1f_holes,
+        '1f_top_sky_leak_cells': int(leak_1f_top.sum()),
+        '2f_roof_gaps_total': int(roof_2f_gaps),
+        '2f_top_perimeter_holes': perim_2f_holes,
+        '2f_top_sky_leak_cells': int(leak_2f_top.sum()),
+        'ok': (
+            len(ceil_1f_gaps) == 0
+            and sum(perim_1f_holes.values()) == 0
+            and int(leak_1f_top.sum()) == 0
+            and roof_2f_gaps == 0
+            and sum(perim_2f_holes.values()) == 0
+            and int(leak_2f_top.sum()) == 0
+        ),
+    }
+
+
 def write_mask(G, path):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     xs, ys, zs = np.nonzero(G)
@@ -433,6 +520,10 @@ def main():
     _, _, _, _, lad_probe = build(plan, probe={'no_upper_ladder': 1})
     walk_neg = check_walkback(hull_occ, hold, main, upper, lad_probe, drop_upper=True)
 
+    enclosure_ok = check_yakata_enclosure(hull_occ, hold, main, upper, ladders)
+    _, _, main_old, upper_old, lad_old = build(plan, probe={'upper_shrink_test': 1})
+    enclosure_neg = check_yakata_enclosure(hull_occ, hold, main_old, upper_old, lad_old)
+
     counts = {}
     for nm, arr in zip(names, arrays):
         cnt, sha = write_mask(arr, os.path.join(HERE, 'masks', 'decks', f'{nm}.vox.txt'))
@@ -445,6 +536,8 @@ def main():
         'combined_cavities': cavities,
         'walk_positive': walk_ok,
         'walk_negative_no_upper_ladder': walk_neg,
+        'enclosure_positive': enclosure_ok,
+        'enclosure_negative_old_x60_146': enclosure_neg,
     }
     with open(os.path.join(HERE, 'verify_decks.json'), 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, indent=2)

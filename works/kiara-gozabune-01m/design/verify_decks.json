@@ -9,8 +9,8 @@
       "sha256": "DD1844708E338813BB01C0277EBF6CD58498AF8A1D3F727C571D7F6F3720C358"
     },
     "upper": {
-      "cells": 16465,
-      "sha256": "790488A9991E752300380D50B1BC7E68A52E6D10DDFEB177DBC4D99C08C1B1FB"
+      "cells": 16817,
+      "sha256": "107992C47220B2350788AB63E136ADCDDED173B42AE16FD746B34C0060FBD56B"
     },
     "ladders": {
       "cells": 602,
@@ -31,7 +31,7 @@
   },
   "combined_cavities": 0,
   "walk_positive": {
-    "standable_cells": 25528,
+    "standable_cells": 25705,
     "gangway_to_hold": true,
     "gangway_to_lower_yakata": true,
     "gangway_to_upper_goza": true,
@@ -39,11 +39,57 @@
     "trapped_cells_from_gangway": 0
   },
   "walk_negative_no_upper_ladder": {
-    "standable_cells": 25454,
+    "standable_cells": 25631,
     "gangway_to_hold": true,
     "gangway_to_lower_yakata": true,
     "gangway_to_upper_goza": false,
     "gangway_to_upper_verandah": false,
     "trapped_cells_from_gangway": 0
+  },
+  "enclosure_positive": {
+    "1f_ceiling_gaps_total": 0,
+    "1f_ceiling_gaps_aft": 0,
+    "1f_ceiling_gaps_front": 0,
+    "1f_top_perimeter_holes": {
+      "z44": 0,
+      "z45": 0,
+      "z46": 0,
+      "z47": 0,
+      "z48": 0
+    },
+    "1f_top_sky_leak_cells": 0,
+    "2f_roof_gaps_total": 0,
+    "2f_top_perimeter_holes": {
+      "z65": 0,
+      "z66": 0,
+      "z67": 0,
+      "z68": 0,
+      "z69": 0
+    },
+    "2f_top_sky_leak_cells": 0,
+    "ok": true
+  },
+  "enclosure_negative_old_x60_146": {
+    "1f_ceiling_gaps_total": 270,
+    "1f_ceiling_gaps_aft": 180,
+    "1f_ceiling_gaps_front": 90,
+    "1f_top_perimeter_holes": {
+      "z44": 0,
+      "z45": 0,
+      "z46": 0,
+      "z47": 98,
+      "z48": 98
+    },
+    "1f_top_sky_leak_cells": 14936,
+    "2f_roof_gaps_total": 0,
+    "2f_top_perimeter_holes": {
+      "z65": 0,
+      "z66": 0,
+      "z67": 0,
+      "z68": 0,
+      "z69": 0
+    },
+    "2f_top_sky_leak_cells": 0,
+    "ok": false
   }
 }

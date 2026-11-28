@@ -16,7 +16,7 @@ SPECS = [
     ('deck-main',  '高松藩御座船 主甲板與櫓床・一層屋形',  '300,151,90', 'main',
      {'kind': 'deck', 'deck': 'main',  'level': 1, 'name': '主甲板與櫓床',     'floor': '32:27,256:27','thick': 2}),
     ('deck-upper', '高松藩御座船 二層御座の間與入母屋屋頂','300,151,90', 'upper',
-     {'kind': 'deck', 'deck': 'upper', 'level': 2, 'name': '二層御座の間',     'floor': '60:49,146:49','thick': 2}),
+     {'kind': 'deck', 'deck': 'upper', 'level': 2, 'name': '二層御座の間',     'floor': '56:49,148:49','thick': 2}),
     ('ladders',    '高松藩御座船 貨艙梯與御座階梯',        '300,151,90', 'ladders',
      {'kind': 'ladders', 'hold-ladder.decks': 'hold,main', 'upper-ladder.decks': 'main,upper'}),
 ]
