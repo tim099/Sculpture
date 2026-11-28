@@ -71,7 +71,7 @@ for name, xyz in (("pivot","28,5,16"),("blade","1,5,2"),("seat","39,1,7")):
     point(scull, name, xyz)
 model(ASM, "yuloh", scull, "21.5,24.5,19", "28,5,16",
       {"kind":"oar","rowers":1,"scull":1,"stroke_deg":20,"render":"pole"})
-model(ASM, "anchor", "apex-one-punt-01m-anchor-stone", "82,21,12.5", "5,1,12",
+model(ASM, "anchor", "apex-one-punt-01m-anchor-stone", "82,21,13.3", "5,1,12",
       {"kind":"anchor","hawse":"87,17,16"}, scale=.65, rotate="72,0,0")
 for name, at in (("bitt-bow","84,23,9.5"),("bitt-stern","27,19,9.5")):
     model(ASM, name, "pinnacle-tekpai-01m-bitt", at, "0,0,0", {}, scale=.5)
