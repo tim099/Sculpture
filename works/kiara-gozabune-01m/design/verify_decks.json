@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "hold": {
+      "cells": 6063,
+      "sha256": "FE9DB7026892E1200B37C1F8EC41A50DD946379C9CCAF46FEB8B4D1278A89933"
+    },
+    "main": {
+      "cells": 15379,
+      "sha256": "DD1844708E338813BB01C0277EBF6CD58498AF8A1D3F727C571D7F6F3720C358"
+    },
+    "upper": {
+      "cells": 16465,
+      "sha256": "790488A9991E752300380D50B1BC7E68A52E6D10DDFEB177DBC4D99C08C1B1FB"
+    },
+    "ladders": {
+      "cells": 602,
+      "sha256": "8C45E3223E12F68027F94459AC5FDA4A9A51A1CF637CA7956FE2BE76CDFB4DDE"
+    }
+  },
+  "overlaps": {
+    "hold_vs_hull": 0,
+    "main_vs_hull": 0,
+    "upper_vs_hull": 0,
+    "ladders_vs_hull": 0,
+    "hold_vs_main": 0,
+    "hold_vs_upper": 0,
+    "hold_vs_ladders": 0,
+    "main_vs_upper": 0,
+    "main_vs_ladders": 0,
+    "upper_vs_ladders": 0
+  },
+  "combined_cavities": 0,
+  "walk_positive": {
+    "standable_cells": 25528,
+    "gangway_to_hold": true,
+    "gangway_to_lower_yakata": true,
+    "gangway_to_upper_goza": true,
+    "gangway_to_upper_verandah": true,
+    "trapped_cells_from_gangway": 0
+  },
+  "walk_negative_no_upper_ladder": {
+    "standable_cells": 25454,
+    "gangway_to_hold": true,
+    "gangway_to_lower_yakata": true,
+    "gangway_to_upper_goza": false,
+    "gangway_to_upper_verandah": false,
+    "trapped_cells_from_gangway": 0
+  }
+}

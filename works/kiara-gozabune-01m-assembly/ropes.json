@@ -1,0 +1,252 @@
+{
+	"schema": 3,
+	"ropes": [
+		{
+			"name": "forestay",
+			"from": "main/head",
+			"to": "船殼/stay-bow",
+			"color": "#2b2620",
+			"thickness": 0.55,
+			"slack": 1.0007,
+			"enabled": true,
+			"group": "standing",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:26:58",
+			"meta": {
+				"kind": "stay"
+			}
+		},
+		{
+			"name": "backstay-p",
+			"from": "main/head",
+			"to": "船殼/backstay-p",
+			"color": "#2b2620",
+			"thickness": 0.45,
+			"slack": 1,
+			"enabled": true,
+			"group": "standing",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:02",
+			"meta": {
+				"kind": "backstay"
+			}
+		},
+		{
+			"name": "backstay-s",
+			"from": "main/head",
+			"to": "船殼/backstay-s",
+			"color": "#2b2620",
+			"thickness": 0.45,
+			"slack": 1,
+			"enabled": true,
+			"group": "standing",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:04",
+			"meta": {
+				"kind": "backstay"
+			}
+		},
+		{
+			"name": "shroud-p1",
+			"from": "main/head",
+			"to": "船殼/shroud-p1",
+			"color": "#2b2620",
+			"thickness": 0.45,
+			"slack": 1,
+			"enabled": true,
+			"group": "standing/shrouds",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:04",
+			"meta": {
+				"kind": "shroud"
+			}
+		},
+		{
+			"name": "shroud-p2",
+			"from": "main/head",
+			"to": "船殼/shroud-p2",
+			"color": "#2b2620",
+			"thickness": 0.45,
+			"slack": 1,
+			"enabled": true,
+			"group": "standing/shrouds",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:06",
+			"meta": {
+				"kind": "shroud"
+			}
+		},
+		{
+			"name": "shroud-s1",
+			"from": "main/head",
+			"to": "船殼/shroud-s1",
+			"color": "#2b2620",
+			"thickness": 0.45,
+			"slack": 1,
+			"enabled": true,
+			"group": "standing/shrouds",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:07",
+			"meta": {
+				"kind": "shroud"
+			}
+		},
+		{
+			"name": "shroud-s2",
+			"from": "main/head",
+			"to": "船殼/shroud-s2",
+			"color": "#2b2620",
+			"thickness": 0.45,
+			"slack": 1,
+			"enabled": true,
+			"group": "standing/shrouds",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:08",
+			"meta": {
+				"kind": "shroud"
+			}
+		},
+		{
+			"name": "main.halyard",
+			"from": "main/halyard",
+			"to": "model:main/yard/pivot",
+			"color": "#a08458",
+			"thickness": 0.4,
+			"slack": 1,
+			"enabled": true,
+			"group": "running/halyards",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:11",
+			"meta": {
+				"kind": "halyard"
+			}
+		},
+		{
+			"name": "main.halyard-fall",
+			"from": "main/halyard",
+			"to": "甲板-main/halyard-belay",
+			"color": "#a08458",
+			"thickness": 0.35,
+			"slack": 1.01,
+			"enabled": true,
+			"group": "running/halyards",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:14",
+			"meta": {
+				"kind": "halyard"
+			}
+		},
+		{
+			"name": "main-course.sheet-p",
+			"from": "sail:main-course/clew-p",
+			"to": "甲板-main/sheet-p",
+			"color": "#a08458",
+			"thickness": 0.38,
+			"slack": 1.02,
+			"enabled": true,
+			"group": "running/sheets",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:17",
+			"meta": {
+				"kind": "sheet",
+				"sail": "main-course"
+			}
+		},
+		{
+			"name": "main-course.sheet-s",
+			"from": "sail:main-course/clew-s",
+			"to": "甲板-main/sheet-s",
+			"color": "#a08458",
+			"thickness": 0.38,
+			"slack": 1.02,
+			"enabled": true,
+			"group": "running/sheets",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:23",
+			"meta": {
+				"kind": "sheet",
+				"sail": "main-course"
+			}
+		},
+		{
+			"name": "main-course.tack-p",
+			"from": "sail:main-course/clew-p",
+			"to": "船殼/tack-p",
+			"color": "#a08458",
+			"thickness": 0.38,
+			"slack": 1.02,
+			"enabled": true,
+			"group": "running/tacks",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:24",
+			"meta": {
+				"kind": "tack",
+				"sail": "main-course"
+			}
+		},
+		{
+			"name": "main-course.tack-s",
+			"from": "sail:main-course/clew-s",
+			"to": "船殼/tack-s",
+			"color": "#a08458",
+			"thickness": 0.38,
+			"slack": 1.02,
+			"enabled": true,
+			"group": "running/tacks",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:24",
+			"meta": {
+				"kind": "tack",
+				"sail": "main-course"
+			}
+		},
+		{
+			"name": "main-course.brace-p",
+			"from": "model:main/yard/ear-p",
+			"to": "甲板-main/brace-p",
+			"color": "#a08458",
+			"thickness": 0.35,
+			"slack": 1.02,
+			"enabled": true,
+			"group": "running/braces",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:26",
+			"meta": {
+				"kind": "brace",
+				"sail": "main-course"
+			}
+		},
+		{
+			"name": "main-course.brace-s",
+			"from": "model:main/yard/ear-s",
+			"to": "甲板-main/brace-s",
+			"color": "#a08458",
+			"thickness": 0.35,
+			"slack": 1.02,
+			"enabled": true,
+			"group": "running/braces",
+			"note": "",
+			"persona": "kiara",
+			"created_at": "2026-11-28T22:27:27",
+			"meta": {
+				"kind": "brace",
+				"sail": "main-course"
+			}
+		}
+	],
+	"groups": []
+}

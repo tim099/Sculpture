@@ -1,0 +1,1190 @@
+{
+  "spawn": {
+    "fleet": [
+      {
+        "i": 0,
+        "team": "blue",
+        "hull": "gozabune",
+        "px": 0,
+        "pz": 80.45,
+        "foe": 1
+      },
+      {
+        "i": 1,
+        "team": "red",
+        "hull": "bezaisen",
+        "px": 0,
+        "pz": -79.2,
+        "foe": 0
+      }
+    ],
+    "lostModels": [],
+    "ropesFloat": [],
+    "ropesStatic": {
+      "ropes": 15,
+      "ends": {
+        "yard": 3,
+        "grid": 23,
+        "model": 0,
+        "rope": 4,
+        "none": 0
+      },
+      "far": [
+        {
+          "name": "forestay",
+          "end": 1,
+          "d0": 2.8,
+          "P": [
+            259,
+            76,
+            34
+          ]
+        },
+        {
+          "name": "backstay-p",
+          "end": 1,
+          "d0": 5,
+          "P": [
+            149,
+            47,
+            36
+          ]
+        },
+        {
+          "name": "backstay-s",
+          "end": 1,
+          "d0": 5,
+          "P": [
+            149,
+            105,
+            36
+          ]
+        },
+        {
+          "name": "main-course.tack-p",
+          "end": 1,
+          "d0": 3,
+          "P": [
+            215,
+            56,
+            30
+          ]
+        },
+        {
+          "name": "main-course.tack-s",
+          "end": 1,
+          "d0": 3,
+          "P": [
+            215,
+            96,
+            30
+          ]
+        }
+      ],
+      "none": [],
+      "unfixed": [],
+      "floatAtStart": []
+    },
+    "sailDev": {
+      "recipes": 3,
+      "ms": 37.6,
+      "sails": [
+        {
+          "name": "main-course",
+          "res": 24,
+          "n": 625,
+          "billow": -52.4
+        },
+        {
+          "name": "pennant",
+          "res": 12,
+          "n": 91,
+          "billow": 6.5
+        },
+        {
+          "name": "ensign",
+          "res": 12,
+          "n": 169,
+          "billow": 8.6
+        }
+      ]
+    },
+    "oars": 20,
+    "crew": 34,
+    "able": 34,
+    "sails": 4,
+    "drive": {
+      "kind": "oar",
+      "k": 1.256,
+      "massT": 91,
+      "waterT": 0,
+      "cap": 1,
+      "tele": 0,
+      "power": 1,
+      "want": 1,
+      "give": 1,
+      "dif": true,
+      "Fx": 17.5,
+      "drag": 47.6,
+      "a": -0.3291,
+      "vTkn": 7.26,
+      "tq": 0,
+      "omDeg": 4.58,
+      "funnels": 1,
+      "P": [
+        {
+          "kind": "sail",
+          "name": "main-course",
+          "at": [
+            217,
+            72,
+            127
+          ],
+          "ok": 1,
+          "on": true,
+          "F": 6.1,
+          "Fy": -0.4
+        },
+        {
+          "kind": "oar",
+          "name": "oar-S1",
+          "at": [
+            63,
+            102,
+            32
+          ],
+          "ok": 1,
+          "F": 0.7,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "S",
+          "chain": "oar-S1 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-P1",
+          "at": [
+            63,
+            49,
+            32
+          ],
+          "ok": 1,
+          "F": 0.2,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "P",
+          "chain": "oar-P1 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-S2",
+          "at": [
+            72,
+            104,
+            32
+          ],
+          "ok": 1,
+          "F": 0.7,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "S",
+          "chain": "oar-S2 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-P2",
+          "at": [
+            72,
+            47,
+            32
+          ],
+          "ok": 1,
+          "F": 0.2,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "P",
+          "chain": "oar-P2 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-S3",
+          "at": [
+            81,
+            105,
+            32
+          ],
+          "ok": 1,
+          "F": 0.7,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "S",
+          "chain": "oar-S3 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-P3",
+          "at": [
+            81,
+            46,
+            32
+          ],
+          "ok": 1,
+          "F": 0.2,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "P",
+          "chain": "oar-P3 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-S4",
+          "at": [
+            90,
+            107,
+            32
+          ],
+          "ok": 1,
+          "F": 0.7,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "S",
+          "chain": "oar-S4 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-P4",
+          "at": [
+            90,
+            44,
+            32
+          ],
+          "ok": 1,
+          "F": 0.2,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "P",
+          "chain": "oar-P4 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-S5",
+          "at": [
+            99,
+            108,
+            32
+          ],
+          "ok": 1,
+          "F": 0.7,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "S",
+          "chain": "oar-S5 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-P5",
+          "at": [
+            99,
+            43,
+            32
+          ],
+          "ok": 1,
+          "F": 0.2,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "P",
+          "chain": "oar-P5 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-S6",
+          "at": [
+            108,
+            109,
+            32
+          ],
+          "ok": 1,
+          "F": 0.7,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "S",
+          "chain": "oar-S6 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-P6",
+          "at": [
+            108,
+            42,
+            32
+          ],
+          "ok": 1,
+          "F": 0.2,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "P",
+          "chain": "oar-P6 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-S7",
+          "at": [
+            117,
+            110,
+            32
+          ],
+          "ok": 1,
+          "F": 0.7,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "S",
+          "chain": "oar-S7 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-P7",
+          "at": [
+            117,
+            41,
+            32
+          ],
+          "ok": 1,
+          "F": 0.2,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "P",
+          "chain": "oar-P7 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-S8",
+          "at": [
+            126,
+            110,
+            32
+          ],
+          "ok": 1,
+          "F": 0.7,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "S",
+          "chain": "oar-S8 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-P8",
+          "at": [
+            126,
+            41,
+            32
+          ],
+          "ok": 1,
+          "F": 0.2,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "P",
+          "chain": "oar-P8 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-S9",
+          "at": [
+            135,
+            111,
+            32
+          ],
+          "ok": 1,
+          "F": 0.7,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "S",
+          "chain": "oar-S9 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-P9",
+          "at": [
+            135,
+            40,
+            32
+          ],
+          "ok": 1,
+          "F": 0.2,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "P",
+          "chain": "oar-P9 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-S10",
+          "at": [
+            144,
+            110,
+            32
+          ],
+          "ok": 1,
+          "F": 0.7,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "S",
+          "chain": "oar-S10 1.00 +1.00"
+        },
+        {
+          "kind": "oar",
+          "name": "oar-P10",
+          "at": [
+            144,
+            41,
+            32
+          ],
+          "ok": 1,
+          "F": 0.2,
+          "Fy": 0,
+          "w": 0.05,
+          "rowers": "1／1",
+          "side": "P",
+          "chain": "oar-P10 1.00 +1.00"
+        },
+        {
+          "kind": "rudder",
+          "name": "舵",
+          "at": [
+            28,
+            76,
+            31
+          ],
+          "ok": 1,
+          "F": 0,
+          "Fy": 11.8,
+          "w": 1,
+          "chain": "舵令 1.00 +1.00 ⇒ 舵 1.00"
+        }
+      ],
+      "chain": null
+    },
+    "zw": 13,
+    "disp": 92.33,
+    "role": "merchant",
+    "cargoT": 25
+  },
+  "oar_only": {
+    "sailSet": "全收",
+    "sailFrac": 0,
+    "knots": 8.16,
+    "driveKind": "oar",
+    "oarsOk": 20,
+    "x": -12.6,
+    "z": 9.8,
+    "lostModels": [],
+    "ropesFloat": []
+  },
+  "sail_stages": {
+    "steps": [
+      {
+        "step": 1,
+        "sailSet": "滿帆",
+        "sail": 1,
+        "knots": 9.7
+      },
+      {
+        "step": 2,
+        "sailSet": "滿帆",
+        "sail": 1,
+        "knots": 10.17
+      },
+      {
+        "step": 3,
+        "sailSet": "滿帆",
+        "sail": 1,
+        "knots": 10.28
+      }
+    ],
+    "final": {
+      "sailSet": "滿帆",
+      "sail": 1,
+      "knots": 10.1
+    },
+    "lostModels": [],
+    "ropesFloat": [],
+    "sailDev": {
+      "recipes": 3,
+      "ms": 37.6,
+      "sails": [
+        {
+          "name": "main-course",
+          "res": 24,
+          "n": 625,
+          "billow": -52.4
+        },
+        {
+          "name": "pennant",
+          "res": 12,
+          "n": 91,
+          "billow": 6.5
+        },
+        {
+          "name": "ensign",
+          "res": 12,
+          "n": 169,
+          "billow": 8.6
+        }
+      ]
+    }
+  },
+  "turn": {
+    "yaw0": 1.734,
+    "yawAfterPort": 4,
+    "yawAfterStbd": 2.677,
+    "dYawPortDeg": 129.88,
+    "dYawStbdDeg": -75.82,
+    "helmPort": {
+      "eff": 1,
+      "loss": {
+        "wheel": 0.4,
+        "rudder": 1,
+        "k": 0.5
+      },
+      "rudder": 1,
+      "u": 1,
+      "dif": true,
+      "spd": 6.99,
+      "massT": 91.3,
+      "M0": 91.3,
+      "N": 1470,
+      "I": 2939.9,
+      "T": 2,
+      "tqR": 448.9,
+      "tqS": 0,
+      "tqD": 269.4,
+      "dS": -1,
+      "dS1": 1,
+      "tqRef": 74.1,
+      "effC": 1,
+      "difRate": 10.499,
+      "yawDeg": 26.762,
+      "side": [
+        -0.5,
+        1
+      ],
+      "R": [
+        {
+          "name": "舵",
+          "w": 1,
+          "ok": 1,
+          "Fy": 35.9,
+          "chain": "舵令 1.00 ⇒ 舵 1.00"
+        }
+      ]
+    },
+    "helmStbd": {
+      "eff": 1,
+      "loss": {
+        "wheel": 0.4,
+        "rudder": 1,
+        "k": 0.5
+      },
+      "rudder": -1,
+      "u": -1,
+      "dif": true,
+      "spd": 7.28,
+      "massT": 91.3,
+      "M0": 91.3,
+      "N": 1470,
+      "I": 2939.9,
+      "T": 2,
+      "tqR": -532.1,
+      "tqS": 0,
+      "tqD": -319.2,
+      "dS": 1,
+      "dS1": 1,
+      "tqRef": 74.1,
+      "effC": 1,
+      "difRate": 12.443,
+      "yawDeg": -26.961,
+      "side": [
+        1,
+        -0.5
+      ],
+      "R": [
+        {
+          "name": "舵",
+          "w": 1,
+          "ok": 1,
+          "Fy": -42.6,
+          "chain": "舵令 1.00 ⇒ 舵 1.00"
+        }
+      ]
+    }
+  },
+  "anchor": {
+    "kBefore": 11.97,
+    "kDrop": 2.26,
+    "chDrop": {
+      "ms": 0.004,
+      "hit": true,
+      "lost": 0,
+      "P": "up",
+      "S": {
+        "st": "down",
+        "rest": false,
+        "pay": 36.8,
+        "hit": 1,
+        "pen": 0,
+        "penAvg": 0.04,
+        "penMax": 1,
+        "end": [
+          1.5,
+          -20,
+          71.5
+        ],
+        "y": [
+          1.5,
+          0.4,
+          -0.6,
+          -1.7,
+          -2.7,
+          -3.7,
+          -4.7,
+          -5.7,
+          -6.7,
+          -7.6,
+          -8.6,
+          -9.5,
+          -10.4,
+          -11.3,
+          -12.2,
+          -13.1,
+          -14,
+          -14.8,
+          -15.7,
+          -16.5,
+          -17.3,
+          -18,
+          -18.7,
+          -19.4,
+          -20
+        ]
+      }
+    },
+    "kWeigh": 7.55,
+    "chWeigh": {
+      "ms": 0.0046,
+      "hit": true,
+      "lost": 0,
+      "P": "up",
+      "S": "up"
+    }
+  },
+  "leak": {
+    "heel0_first": {
+      "lvl": 1.4,
+      "tons": 137,
+      "kind": "舷牆頂（露天甲板）",
+      "deck": "下層貨艙",
+      "side": "左舷",
+      "x": 15.1,
+      "gate": [
+        151,
+        44,
+        24
+      ],
+      "at": [
+        116,
+        58,
+        1
+      ],
+      "cells": 121023,
+      "below": true
+    },
+    "heel0_sinkT": 278,
+    "heel10_first": {
+      "lvl": 1,
+      "tons": 95,
+      "kind": "舷牆頂（露天甲板）",
+      "deck": "下層貨艙",
+      "side": "右舷",
+      "x": 15.1,
+      "gate": [
+        151,
+        107,
+        24
+      ],
+      "at": [
+        60,
+        95,
+        27
+      ],
+      "cells": 264884,
+      "below": true
+    }
+  },
+  "nation": {
+    "initial": {
+      "nation": null,
+      "ok": null,
+      "map": null,
+      "own": {
+        "2": "japan"
+      },
+      "miss": [],
+      "variants": [],
+      "atlas": [
+        530,
+        130
+      ]
+    },
+    "spain": {
+      "nation": "spain",
+      "ok": true,
+      "map": {
+        "2": 5,
+        "3": 6
+      },
+      "own": {
+        "2": "japan"
+      },
+      "miss": [],
+      "variants": [
+        "spain"
+      ],
+      "atlas": [
+        790,
+        130
+      ]
+    },
+    "restored": {
+      "nation": null,
+      "ok": false,
+      "map": null,
+      "own": {
+        "2": "japan"
+      },
+      "miss": [],
+      "variants": [
+        "spain"
+      ],
+      "atlas": [
+        790,
+        130
+      ]
+    }
+  },
+  "fps": {
+    "gangway": {
+      "on": true,
+      "mode": 0,
+      "eo": 16,
+      "paused": false,
+      "fol": null,
+      "jz": 0,
+      "ez": 43,
+      "v": [
+        0,
+        0
+      ],
+      "pos": [
+        156,
+        48,
+        27
+      ],
+      "yaw": 0,
+      "pitch": 0,
+      "near": null,
+      "climb": null,
+      "lads": [
+        "梯子/hold-ladder 174.5,75.5,6→150.5,75.5,27",
+        "梯子/upper-ladder 112.5,75.5,27→137.5,75.5,49"
+      ],
+      "mv": {
+        "f": 0,
+        "b": 0,
+        "l": 0,
+        "r": 0,
+        "tl": 0,
+        "tr": 0,
+        "lu": 0,
+        "ld": 0,
+        "up": 0,
+        "dn": 0
+      }
+    },
+    "navGangway": {
+      "a": [
+        1,
+        0
+      ],
+      "b": [
+        1,
+        0
+      ],
+      "reach": true
+    },
+    "upper": {
+      "on": true,
+      "mode": 0,
+      "eo": 14,
+      "paused": false,
+      "fol": null,
+      "jz": 0,
+      "ez": 63,
+      "v": [
+        0,
+        0
+      ],
+      "pos": [
+        138,
+        75,
+        49
+      ],
+      "yaw": 0.2,
+      "pitch": 0,
+      "near": null,
+      "climb": null,
+      "lads": [
+        "梯子/hold-ladder 174.5,75.5,6→150.5,75.5,27",
+        "梯子/upper-ladder 112.5,75.5,27→137.5,75.5,49"
+      ],
+      "mv": {
+        "f": 0,
+        "b": 0,
+        "l": 0,
+        "r": 0,
+        "tl": 0,
+        "tr": 0,
+        "lu": 0,
+        "ld": 0,
+        "up": 0,
+        "dn": 0
+      }
+    },
+    "navUpper": {
+      "a": [
+        2,
+        0
+      ],
+      "b": [
+        2,
+        0
+      ],
+      "reach": true
+    },
+    "verandah": {
+      "on": true,
+      "mode": 0,
+      "eo": 16,
+      "paused": false,
+      "fol": null,
+      "jz": 0,
+      "ez": 65,
+      "v": [
+        0,
+        0
+      ],
+      "pos": [
+        120,
+        56,
+        49
+      ],
+      "yaw": 0.5,
+      "pitch": 0,
+      "near": null,
+      "climb": null,
+      "lads": [
+        "梯子/hold-ladder 174.5,75.5,6→150.5,75.5,27",
+        "梯子/upper-ladder 112.5,75.5,27→137.5,75.5,49"
+      ],
+      "mv": {
+        "f": 0,
+        "b": 0,
+        "l": 0,
+        "r": 0,
+        "tl": 0,
+        "tr": 0,
+        "lu": 0,
+        "ld": 0,
+        "up": 0,
+        "dn": 0
+      }
+    },
+    "hold": {
+      "on": true,
+      "mode": 0,
+      "eo": 16,
+      "paused": false,
+      "fol": null,
+      "jz": 0,
+      "ez": 22,
+      "v": [
+        0,
+        0
+      ],
+      "pos": [
+        174,
+        75,
+        6
+      ],
+      "yaw": 0,
+      "pitch": 0,
+      "near": null,
+      "climb": null,
+      "lads": [
+        "梯子/hold-ladder 174.5,75.5,6→150.5,75.5,27",
+        "梯子/upper-ladder 112.5,75.5,27→137.5,75.5,49"
+      ],
+      "mv": {
+        "f": 0,
+        "b": 0,
+        "l": 0,
+        "r": 0,
+        "tl": 0,
+        "tr": 0,
+        "lu": 0,
+        "ld": 0,
+        "up": 0,
+        "dn": 0
+      }
+    },
+    "navHold": {
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        0,
+        0
+      ],
+      "reach": true
+    },
+    "ladders": [
+      {
+        "name": "梯子/hold-ladder",
+        "steps": [
+          [
+            172,
+            75,
+            6
+          ],
+          [
+            152,
+            75,
+            26
+          ]
+        ],
+        "ia": [
+          174.5,
+          76.5,
+          6
+        ],
+        "broken": false
+      },
+      {
+        "name": "梯子/upper-ladder",
+        "steps": [
+          [
+            114,
+            75,
+            27
+          ],
+          [
+            135,
+            75,
+            48
+          ]
+        ],
+        "ia": [
+          112.5,
+          76.5,
+          27
+        ],
+        "broken": false
+      }
+    ],
+    "hands": {
+      "n": 8,
+      "states": {
+        "climb": 1,
+        "walk": 4,
+        "wait": 3
+      },
+      "on": {
+        "h0": 5,
+        "h1": 3
+      },
+      "called": 0,
+      "joined": 0,
+      "ms": 0.1,
+      "home": "h0",
+      "reach": [
+        "h0",
+        "h1",
+        "h2"
+      ],
+      "gun0": {},
+      "pm0": {},
+      "helm0": 1,
+      "levels": [
+        {
+          "key": "h0",
+          "name": "下層貨艙",
+          "zr": [
+            -4,
+            16
+          ],
+          "meta": true,
+          "cells": 1494,
+          "regs": [
+            1494
+          ],
+          "own": false
+        },
+        {
+          "key": "h1",
+          "name": "主甲板與櫓床",
+          "zr": [
+            17,
+            38
+          ],
+          "meta": true,
+          "cells": 2521,
+          "regs": [
+            2521
+          ],
+          "own": false
+        },
+        {
+          "key": "h2",
+          "name": "二層御座の間",
+          "zr": [
+            39,
+            69
+          ],
+          "meta": true,
+          "cells": 814,
+          "regs": [
+            814
+          ],
+          "own": false
+        }
+      ],
+      "ladders": [
+        {
+          "name": "梯子/hold-ladder",
+          "from": "h0:0",
+          "to": "h1:0",
+          "x": 163,
+          "used": 6,
+          "broken": false
+        },
+        {
+          "name": "梯子/upper-ladder",
+          "from": "h1:0",
+          "to": "h2:0",
+          "x": 125,
+          "used": 0,
+          "broken": false
+        }
+      ],
+      "path": {
+        "n": 23,
+        "ms": 1
+      },
+      "idle": [],
+      "idleN": 0,
+      "fromGun": 0,
+      "refresh": {
+        "re": 2,
+        "n": 0,
+        "ms": 0,
+        "dirty": false,
+        "log": []
+      }
+    }
+  },
+  "night": {
+    "shipwin": {
+      "on": true,
+      "xz": false,
+      "part": false,
+      "lit": 1,
+      "win": 1,
+      "draw": {
+        "ships": 0,
+        "cards": 0,
+        "glow": 0,
+        "ms": 0
+      },
+      "ships": [
+        {
+          "i": 0,
+          "name": "高松藩御座船",
+          "hull": "gozabune",
+          "key": [
+            16777215,
+            0
+          ],
+          "wins": 36,
+          "ok": 36,
+          "on": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ]
+        }
+      ]
+    },
+    "lostModels": []
+  }
+}
