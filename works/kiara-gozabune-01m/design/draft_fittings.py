@@ -70,16 +70,16 @@ def main():
                      ('繫纜柱-艫P', 44,  63 - dy_probe), ('繫纜柱-艫S', 44,  84 + dy_probe)):
         items.append((nm, WORK_MAIN, 'pinnacle-tekpai-01m-bitt', (x, y, 27), (4, 4, 6), '0,0,0', '1.0', '0,0,0', {'deco': 1}))
 
-    # 4) 停泊夜燈與御座廊燈（gura-tridente-01m-lantern, kind=light, light=amber, 不標 deco）
-    # 掛於艫兩側與上層前陽台兩角（實踩甲板面 z=27 與 z=49）
-    for nm, host, x, y, z in (
-        ('艉燈-P', WORK_MAIN,  35, 62 - dy_probe, 27),
-        ('艉燈-S', WORK_MAIN,  35, 85 + dy_probe, 27),
-        ('廊燈-P', WORK_UPPER, 141, 55 - dy_probe, 49),
-        ('廊燈-S', WORK_UPPER, 141, 92 + dy_probe, 49),
+    # 4) 和式停泊夜燈與御座廊燈（kiara-gozabune-01m-lantern, kind=light, light=amber, 不標 deco）
+    # 掛於艫兩側與上層前陽台兩角（實踩甲板面 z=27 與 z=49；保留原 id 以維持 Blockside 掛點一致）
+    for nm, host, x, y, z, mid in (
+        ('艉燈-P', WORK_MAIN,  35, 62 - dy_probe, 27, 'light-1'),
+        ('艉燈-S', WORK_MAIN,  35, 85 + dy_probe, 27, 'light-2'),
+        ('廊燈-P', WORK_UPPER, 141, 55 - dy_probe, 49, 'light-3'),
+        ('廊燈-S', WORK_UPPER, 141, 92 + dy_probe, 49, 'light-4'),
     ):
-        items.append((nm, host, 'gura-tridente-01m-lantern', (x, y, z), (4, 4, 9), '0,0,0', '0.25', '0,0,0',
-                      {'kind': 'light', 'light': 'amber'}))
+        items.append((nm, host, 'kiara-gozabune-01m-lantern', (x, y, z), (4, 4, 9), '0,0,0', '0.25', '0,0,0',
+                      {'id': mid, 'kind': 'light', 'light': 'amber'}))
 
     # 5) 碰撞與落腳檢查（每件盒子內採樣 vs ship_occ，並確認腳下地板實心）
     occ_hits = 0

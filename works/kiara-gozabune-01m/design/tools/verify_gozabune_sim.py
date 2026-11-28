@@ -30,7 +30,7 @@ CHROME_PATHS = [
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OVERLAYS = os.path.normpath(os.path.join(HERE, '..', 'overlays'))
-DEFAULT_ROOT = r'D:\Unity\Blocksail\external\.wt-kiara-gozabune'
+DEFAULT_ROOT = r'D:\Unity\Blocksail\external\Blockside'
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
