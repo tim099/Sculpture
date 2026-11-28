@@ -1,0 +1,136 @@
+{
+	"schema": 3,
+	"links": [
+		{
+			"name": "hull",
+			"work": "sirius-bezaisen-01m",
+			"at": [
+				0,
+				0,
+				0
+			],
+			"turn": 0,
+			"mirror": "",
+			"pivot": [
+				224,
+				128,
+				170
+			],
+			"enabled": true,
+			"created_at": "2026-11-28T21:48:46",
+			"persona": "Sirius",
+			"note": "",
+			"meta": {
+				"id": "ship-1",
+				"kind": "ship",
+				"waterline_z": 16
+			}
+		},
+		{
+			"name": "hold",
+			"work": "sirius-bezaisen-01m-hold",
+			"at": [
+				0,
+				0,
+				0
+			],
+			"turn": 0,
+			"mirror": "",
+			"pivot": [
+				224,
+				128,
+				170
+			],
+			"enabled": true,
+			"created_at": "2026-11-28T21:48:49",
+			"persona": "Sirius",
+			"note": "",
+			"meta": {
+				"deck": "hold",
+				"floor": "45:12,171:12",
+				"id": "deck-1",
+				"kind": "deck",
+				"level": 1,
+				"thick": 1
+			}
+		},
+		{
+			"name": "weather",
+			"work": "sirius-bezaisen-01m-deck",
+			"at": [
+				0,
+				0,
+				0
+			],
+			"turn": 0,
+			"mirror": "",
+			"pivot": [
+				224,
+				128,
+				170
+			],
+			"enabled": true,
+			"created_at": "2026-11-28T21:48:57",
+			"persona": "Sirius",
+			"note": "",
+			"meta": {
+				"deck": "weather",
+				"floor": "22:30,204:30",
+				"id": "deck-2",
+				"kind": "deck",
+				"level": 2,
+				"thick": 2
+			}
+		},
+		{
+			"name": "ladder",
+			"work": "sirius-bezaisen-01m-ladder",
+			"at": [
+				0,
+				0,
+				0
+			],
+			"turn": 0,
+			"mirror": "",
+			"pivot": [
+				224,
+				128,
+				170
+			],
+			"enabled": true,
+			"created_at": "2026-11-28T21:49:01",
+			"persona": "Sirius",
+			"note": "",
+			"meta": {
+				"hold-ladder.decks": "hold,weather",
+				"id": "ladders-1",
+				"kind": "ladders"
+			}
+		},
+		{
+			"name": "main",
+			"work": "sirius-bezaisen-01m-mast",
+			"at": [
+				0,
+				0,
+				0
+			],
+			"turn": 0,
+			"mirror": "",
+			"pivot": [
+				224,
+				128,
+				170
+			],
+			"enabled": true,
+			"created_at": "2026-11-28T21:49:10",
+			"persona": "Sirius",
+			"note": "",
+			"meta": {
+				"id": "mast-1",
+				"kind": "mast",
+				"mast": "main"
+			}
+		}
+	]
+}
