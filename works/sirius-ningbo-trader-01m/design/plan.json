@@ -1,0 +1,27 @@
+{
+  "task": 1412,
+  "meters_per_voxel": 0.1,
+  "frame": [256, 128, 230],
+  "center": 64,
+  "waterline": 24,
+  "deck": 38,
+  "hold": 12,
+  "sections": [
+    [20,36,7,22,24,60], [29,23,12,24,27,58], [40,13,16,27,30,55],
+    [55,6,20,28,31,50], [76,4,22,30,33,44], [104,4,23,31,34,43],
+    [133,4,23,31,34,43], [162,4,22,30,33,43], [190,5,19,27,30,46],
+    [210,8,16,24,27,50], [226,14,12,21,25,52], [240,32,8,18,22,55]
+  ],
+  "masts": {
+    "main": {"x": 165, "head": 198, "top": 170, "foot": 51, "top_scale": 1.04, "foot_scale": 1.0, "lean": 10, "battens": 10, "level": 1, "pivot": 77},
+    "fore": {"x": 217, "head": 142, "top": 125, "foot": 53, "top_scale": 0.56, "foot_scale": 0.58, "lean": 4, "battens": 6, "level": 2, "pivot": 28},
+    "mizzen": {"x": 72, "head": 104, "top": 87, "foot": 52, "top_scale": 0.36, "foot_scale": 0.40, "lean": 7, "battens": 4, "level": 3, "pivot": 77}
+  },
+  "references": {
+    "matsura_ningbo": "https://nippon.zaidan.info/seikabutsu/2005/00253/contents/0001.htm",
+    "utokyo_copy": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/5150ecfb-3b69-5f62-32e1-90a333c88bac",
+    "utokyo_catalog": "https://museum.c.u-tokyo.ac.jp/kaishiList20181202.pdf",
+    "nagasaki_designation": "https://www.pref.nagasaki.jp/bunkadb/index.php/view/398",
+    "trade": "https://kansai-u.repo.nii.ac.jp/record/16004/files/KU-0150-20100125-04.pdf"
+  }
+}
