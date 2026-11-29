@@ -1,0 +1,92 @@
+{
+	"schema": 3,
+	"ropes": [
+		{
+			"name": "forestay",
+			"from": "main/head",
+			"to": "forestay",
+			"color": "#654c36",
+			"thickness": 0.34,
+			"slack": 1.005,
+			"enabled": true,
+			"group": "standing",
+			"note": "",
+			"persona": "Sirius",
+			"created_at": "2026-11-29T10:17:25"
+		},
+		{
+			"name": "backstay",
+			"from": "main/head",
+			"to": "backstay",
+			"color": "#654c36",
+			"thickness": 0.34,
+			"slack": 1.005,
+			"enabled": true,
+			"group": "standing",
+			"note": "",
+			"persona": "Sirius",
+			"created_at": "2026-11-29T10:17:26"
+		},
+		{
+			"name": "shroud-p",
+			"from": "main/head",
+			"to": "shroud-p",
+			"color": "#654c36",
+			"thickness": 0.34,
+			"slack": 1.005,
+			"enabled": true,
+			"group": "standing",
+			"note": "",
+			"persona": "Sirius",
+			"created_at": "2026-11-29T10:17:28"
+		},
+		{
+			"name": "shroud-s",
+			"from": "main/head",
+			"to": "shroud-s",
+			"color": "#654c36",
+			"thickness": 0.34,
+			"slack": 1.005,
+			"enabled": true,
+			"group": "standing",
+			"note": "",
+			"persona": "Sirius",
+			"created_at": "2026-11-29T10:17:30"
+		},
+		{
+			"name": "sheet-p",
+			"from": "sail:main-course/clew-p",
+			"to": "sheet-p",
+			"color": "#654c36",
+			"thickness": 0.24,
+			"slack": 1.04,
+			"enabled": true,
+			"group": "running/sheets",
+			"note": "",
+			"persona": "Sirius",
+			"created_at": "2026-11-29T10:17:31",
+			"meta": {
+				"kind": "sheet",
+				"sail": "main-course"
+			}
+		},
+		{
+			"name": "sheet-s",
+			"from": "sail:main-course/clew-s",
+			"to": "sheet-s",
+			"color": "#654c36",
+			"thickness": 0.24,
+			"slack": 1.04,
+			"enabled": true,
+			"group": "running/sheets",
+			"note": "",
+			"persona": "Sirius",
+			"created_at": "2026-11-29T10:17:34",
+			"meta": {
+				"kind": "sheet",
+				"sail": "main-course"
+			}
+		}
+	],
+	"groups": []
+}
