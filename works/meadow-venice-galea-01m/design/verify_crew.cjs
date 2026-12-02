@@ -19,8 +19,9 @@ const models = rows.map(r => ({kind: "oar", meta: {rowers: 4},
 const sh = {models, T: {cy: 160.5}};
 const crew = [];
 oarCrew(sh, g, {}, crew, (role, at) => crew.push({role, at}));
-assert.equal(sh.oarWant, 196);
-assert.equal(crew.length, 196);
+assert.equal(rows.length, 50);
+assert.equal(sh.oarWant, 200);
+assert.equal(crew.length, 200);
 let direct = 0;
 for (let i = 0; i < rows.length; i++) {
     for (let j = 0; j < 4; j++) {
@@ -29,7 +30,7 @@ for (let i = 0; i < rows.length; i++) {
         if (crew[i * 4 + j].at.every((v, k) => v === expected[k])) direct++;
     }
 }
-assert.equal(direct, 196);
+assert.equal(direct, 200);
 const summary = {oars: models.length, want: sh.oarWant, stood: crew.length, direct, static_voxels: occupancy.size};
 fs.writeFileSync(path.join(d, "verify_crew.json"), JSON.stringify(summary, null, 2) + "\n");
 console.log(summary);

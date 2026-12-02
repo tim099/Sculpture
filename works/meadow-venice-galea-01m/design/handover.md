@@ -22,7 +22,7 @@ TASK-1297 的候選成品在 Blockside 分支 `codex/galea-1297-handover`，提�
 
 ## 驗收
 
-- 147,123 格與組裝清單逐格一致。實心結構 1 塊，封閉空腔、重疊與越界均為 0。49 支槳各掃 360 個相位，與木構和新增設備的保守淨空下界 6.8 mm。[格子與槳掃掠](verify_handover.json)
+- 初版交船時 147,123 格與組裝清單逐格一致，49 支槳各掃 360 個相位，與木構和設備的保守淨空下界為 6.8 mm。補槳後的讀數見下節。
 - 16 條索、32 端都綁定。匯出斷索、斷帆及損壞模型均為 0。[索端報告](handover/ropebind_galea.md)
 - 物料間 1.00 × 0.70 × 1.40 m，房間檢查找到 7 格門洞。第一人稱上下梯都完成，兩個方向走過艙蓋時均打開到位。艙蓋辨識 142 格開口。[第一人稱讀數](handover/blockside_galea_interiors.json)
 - shipcheck 和樓梯、甲板連通檢查均為 0 錯誤。唯一警告是左舷 24 槳、右舷 25 槳。[匯入檢查](handover/shipcheck_galea.md) · [樓梯檢查](handover/ladcheck_galea.md)
@@ -30,3 +30,9 @@ TASK-1297 的候選成品在 Blockside 分支 `codex/galea-1297-handover`，提�
 - 五門專用艏砲均完成首輪與補給後再射。共 23 發，誤傷本船 0。[試射](handover/blocksail_galea_gunnery.json)
 
 既有槳手近景及泊位旁的視覺重疊已由 Tim 接受。整張任務保留既有未勾項，候選成品供交船審閱。
+
+## 左舷艉端補槳（2026-12-02）
+
+依 Tim 指定，將原本 24／25 槳改為兩舷各 25。新增的左舷 `oar-P25`（`oar-50`）在 x=108.5，鏡像右舷 `oar-S01`。原有槳位與物件編號保留，該站補上划手座 194 格及槳架 558 格。
+
+組裝共 147,875 格，與設計逐格相同，結構 1 塊、封閉空腔、重疊、越界均為 0。50 支槳各掃 360 個相位，保守淨空下界為 6.8 mm。設計及遊戲槳手站位均為 200／200，重匯 checksum 為 `480082492`。[格子與槳掃掠](verify_handover.json) · [槳手站位](verify_crew.json) · [Blockside 俯視圖](handover/galea-port-oar.png)

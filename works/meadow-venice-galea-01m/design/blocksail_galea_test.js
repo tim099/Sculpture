@@ -155,7 +155,7 @@ async ({layout, timber, oarCells}) => {
     report.legs.push(leg('starboard_turn_half_power',8,1,1,-1));
     report.legs.push(leg('reverse_furled',24,8,0,0));
     KEYS.l = KEYS.r = false;
-    if (onBoard.length !== 196 || oars.length !== 49 || report.legs.some(r =>
+    if (onBoard.length !== 200 || oars.length !== 50 || report.legs.some(r =>
         r.crewBadTicks || r.solidHits || r.visibleFrames.length !== 2 || !r.final.afloat))
       throw Error("Trial regression: " + JSON.stringify(report));
     if (!(report.legs[1].bothWays && report.legs[2].bothWays && report.legs.at(-1).final.knots < 0))

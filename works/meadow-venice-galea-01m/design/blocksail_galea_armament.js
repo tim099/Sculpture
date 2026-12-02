@@ -74,7 +74,7 @@ async () => {
     report.selfHits = sh.hits;
     report.afloat = !sh.sunk;
     report.ok = report.firstVolley.length===5 && rows.every(r=>r.shots>r.ammoInitial &&
-        r.replenished>0 && r.clearedHull===r.shots && r.alive) && report.selfHits===0 && report.rowers===196;
+        r.replenished>0 && r.clearedHull===r.shots && r.alive) && report.selfHits===0 && report.rowers===200;
     return report;
   };
   return report;

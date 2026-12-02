@@ -53,7 +53,8 @@ def main():
     assert assembled == expected
     rows = json.loads((D / "oar_layout.json").read_text())
     models = json.loads((WORKS / (NAME + "-rails") / "models.json").read_text())["models"]
-    assert len(models) == 49
+    assert len(models) == len(rows) == 50
+    assert sorted(r["x"] for r in rows if r["side"] == 1) == sorted(r["x"] for r in rows if r["side"] == -1)
     actual_oar = read(Path(sys.argv[2]))
     assert actual_oar == read(D / "masks" / "upper" / "oar.txt")
     points = np.array(list(actual_oar), float) + .5
@@ -81,7 +82,7 @@ def main():
             worst = min(worst, bound)
     assert worst > 0, worst
     stats = verify({p: c for p, c in assembled.items() if p[2] < 55}, rows)
-    assert stats["seats"] == 196 and stats["min_body_gap_mm"] > 0
+    assert stats["seats"] == 200 and stats["min_body_gap_mm"] > 0
     stats["assembled_timber_voxels"] = len(assembled)
     stats["each_oar_model_voxels"] = len(actual_oar)
     stats["min_actual_oar_to_timber_bound_mm"] = round(worst * 100, 1)

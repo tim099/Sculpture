@@ -38,8 +38,10 @@ def design():
                 for z in range(18, 21):
                     deck[x, y, z] = 104
     oars = []
+    stations = list(range(108, 397, PITCH))
     for side in (1, -1):
-        xs = range(108 + (PITCH if side < 0 else 0), 397, PITCH)
+        # Append the restored aft port station so the original P01–P24 names stay stable.
+        xs = stations if side > 0 else stations[1:] + stations[:1]
         for i, x in enumerate(xs, 1):
             for dx in range(-7, 3):
                 for dy in range(4, PIVOT_Y):
@@ -154,7 +156,7 @@ def main():
     if "--probe" in sys.argv:
         assert stats["min_wood_bound_mm"] < 0, stats
         return
-    assert stats["seats"] == 196 and min(stats[k] for k in ("min_wood_bound_mm", "min_body_gap_mm", "min_shaft_to_body_mm", "min_adjacent_shafts_mm")) > 0, stats
+    assert stats["oars"] == 50 and stats["seats"] == 200 and min(stats[k] for k in ("min_wood_bound_mm", "min_body_gap_mm", "min_shaft_to_body_mm", "min_adjacent_shafts_mm")) > 0, stats
     assert stats["max_body_shift_mm"] < 590, stats
     oar = {}
     for y in range(INBOARD + OUTBOARD + 1):
