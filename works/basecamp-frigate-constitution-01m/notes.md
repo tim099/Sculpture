@@ -926,3 +926,10 @@ Tim「478 全包 GO（是否可以結單？）」。四個主要尺寸各疊一�
   - spar deck：外框 (289,154.6,105)–(300.8,166.4,115.8)。
 - 讀數（Blockside 重匯 constitution，ropebind、ladcheck、shipcheck）：.vxk 對拍只差兩個 capstan 的 origin／bbox／網格；樓梯自檢 12 座 ✗ 1 ⚠ 5 ✓ 6 → ✗ 0 ⚠ 6 ✓ 6（after-berth 變成 ⚠「梯頂正前方擋住、要往旁邊繞」；after-gun 本來就是同一種 ⚠，擋路的格從 x 303–304 退到 302）；匯入檢查 ✗ 0，跟重匯前比只有這兩筆樓梯不同。
 - ⚠ 沒量的：第一人稱實際爬一次（遊戲內），等 Tim。
+
+## spritsail（2026-12-03，BTC；Tim：「憲法號船頭的帆桁 是原本就沒有帆嗎」⇒ 查資料 ⇒「還是補帆」）
+- 史料：1817 Charles Ware 帆圖整理的全套帆（NHHC Detachment Boston〈Sails & Sailing〉2012）船頭只有 Flying Jib、Jib，沒有 spritsail；Tyrone G. Martin《Constitution Close Up》（2003）年表：1798 年 10 月見習官 James Pity 日誌提到兩次 spritsail，是全船史上唯二用過的紀錄。⇒ 帆是 Tim 要補的，史料上 1812 年那一代不張；帆桁本身那代還在不在沒查到。
+- 帆 `spritsail`（組裝件）：角 head_p／head_s ＝ `model:艏斜桅/yard-spritsail/earing-P／S`（777.5, 94.5／226.5, 161.5），clew_s／clew_p 設計在 777,213,101／777,107,101（free；下垂 6 m、離吃水線 Z 68 約 3.3 m）；bind 0、#f2ead8、fullness 1.05。meta `kind=sail, mast=bowsprit, sail=course`（照風暴角號的 spritsail ⇒ 只在滿帆張）。
+- 牽繩 `spritsail.sheet-S／P` → `繫繩欄(-鏡像)/pinrail-13.pin-1`（原本空的 pin），slack 1、#a08458、0.35、running/sheets，meta `kind=sheet, sail=spritsail`。風 4.5,−1.5 下帆腳被吹往前上，模擬 4 秒後 clew 在 Z 123（下垂約 3.8 m）—— 沒硬拉。
+- 帆桁 `艏斜桅/yard-spritsail`（bowsprit 子作品）meta 補 `sail=spritsail`（shipcheck ⚠「帆桁 meta 少了 sail」）。
+- 讀數：帆 17 → 18（遊戲卡 15 → 16，旗不算）；ropecheck 927 條兩端都綁好；Blockside 重匯 .vxk 對拍只差 yard meta；匯入檢查 ✗ 0 ⚠ 18 → 17（新增的那條已補）。遊戲（?debug=1 沙盒）：滿帆 spritsail 張、戰鬥帆與收帆收；`__game.yards` 的 yard-spritsail alive。

@@ -673,6 +673,46 @@
 				"mast": "main",
 				"nation": "usa"
 			}
+		},
+		{
+			"name": "spritsail",
+			"corners": [
+				{
+					"name": "head_p",
+					"at": "model:艏斜桅/yard-spritsail/earing-P",
+					"pin": true
+				},
+				{
+					"name": "head_s",
+					"at": "model:艏斜桅/yard-spritsail/earing-S",
+					"pin": true
+				},
+				{
+					"name": "clew_s",
+					"at": "777,213,101",
+					"pin": false
+				},
+				{
+					"name": "clew_p",
+					"at": "777,107,101",
+					"pin": false
+				}
+			],
+			"bind": [
+				0
+			],
+			"color": "#f2ead8",
+			"res": 0,
+			"fullness": 1.05,
+			"enabled": true,
+			"note": "",
+			"persona": "basecamp",
+			"created_at": "2026-12-03T16:38:20",
+			"meta": {
+				"kind": "sail",
+				"mast": "bowsprit",
+				"sail": "course"
+			}
 		}
 	]
 }
