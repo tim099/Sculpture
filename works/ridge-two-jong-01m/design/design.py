@@ -136,6 +136,12 @@ for side in (-1,1):
         H[364:367,120+side*off,69:71]=213 if off in (40,50) else 104
     for off in (50,51):
         H[364:367,120+side*off,66:69]=104
+# TASK-1541. Two raised walkways flank the keel. Leave the ladder landing at z=1.
+W=piece('bilge')
+for side in (-1,1):
+    for x in range(155,291):
+        for dy in range(5,9):
+            W[x,120+side*dy,2]=104 if x%12 else 68
 def metrics(a):
     i,j,k=np.nonzero(a)
     v=a[i.min():i.max()+1,j.min():j.max()+1,k.min():k.max()+1]

@@ -27,7 +27,7 @@ def anchor(k,name,at):call(sub='anchor',work=work(k),name=name,at=at,overwrite=1
 def link(w,k,meta):call(sub='link',work=w,name=k,source_work=work(k),at=[0,0,0],meta=meta)
 def model(w,name,source,at,pivot,meta,scale=1,rot=[0,0,0]):
     call(sub='model',work=w,name=name,source_work=source,at=at,pivot=pivot,meta=meta,scale=scale,rotate=rot,overwrite=1)
-parts={'hull':'船殼','hold':'貨艙底板','main':'主甲板','quarter':'艉樓','bilge-ladder':'艙底梯','hold-ladder':'貨艙梯','aft-ladder':'艉樓梯','mast-fore':'前桅','mast-main':'主桅','mast-mizzen':'後桅','bowsprit':'斜桅','rudder':'尾舵與長舵柄'}
+parts={'hull':'船殼','bilge':'艙底走板','hold':'貨艙底板','main':'主甲板','quarter':'艉樓','bilge-ladder':'艙底梯','hold-ladder':'貨艙梯','aft-ladder':'艉樓梯','mast-fore':'前桅','mast-main':'主桅','mast-mizzen':'後桅','bowsprit':'斜桅','rudder':'尾舵與長舵柄'}
 if 'stamp' in steps:
     for k,title in parts.items():
         w=work(k)
@@ -48,7 +48,8 @@ if 'link' in steps:
         link(work(upper),k,{'kind':'ladders','stair.decks':levels})
     for name,(x,z) in zip(('foot','lo','hi','head'),[(180,1),(183,4),(195,22),(199,26)]):
         anchor('bilge-ladder','stair.'+name,[x,120,z])
-    link(work('hold'),'bilge-ladder',dict(kind='ladders'))
+    link(work('hold'),'bilge-ladder',{'kind':'ladders','stair.decks':'bilge,hold'})
+    link(A,'bilge',dict(kind='deck',deck='bilge',name='艙底',level=-1,floor='155:1,290:1',thick=1))
     link(A,'hull',dict(kind='ship',waterline_z=36))
     link(A,'hold',dict(kind='deck',deck='hold',name='貨艙',level=0,floor='78:26,395:26',thick=1))
     link(A,'main',dict(kind='deck',deck='main',name='通長主甲板',level=1,floor='56:50,326:50,334:51,350:53,366:55,382:57,398:59,414:61,422:62',thick=1))
