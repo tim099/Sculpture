@@ -1,0 +1,153 @@
+{
+	"schema": 3,
+	"wind": [
+		4.5,
+		-1.5,
+		0
+	],
+	"seconds": 3,
+	"sails": [
+		{
+			"name": "main-lateen",
+			"corners": [
+				{
+					"name": "tack",
+					"at": "model:mast-main/yard-main/fore",
+					"pin": true
+				},
+				{
+					"name": "head",
+					"at": "model:mast-main/yard-main/peak",
+					"pin": true
+				},
+				{
+					"name": "clew",
+					"at": "151.5,69.5,55.5",
+					"pin": false
+				}
+			],
+			"bind": [
+				0
+			],
+			"color": "#f5dcaa",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T22:47:52",
+			"meta": {
+				"kind": "sail",
+				"mast": "main",
+				"sail": "gaff",
+				"set": 2
+			}
+		},
+		{
+			"name": "mizzen-lateen",
+			"corners": [
+				{
+					"name": "tack",
+					"at": "model:mast-mizzen/yard-mizzen/fore",
+					"pin": true
+				},
+				{
+					"name": "head",
+					"at": "model:mast-mizzen/yard-mizzen/peak",
+					"pin": true
+				},
+				{
+					"name": "clew",
+					"at": "57.5,69.5,58.5",
+					"pin": false
+				}
+			],
+			"bind": [
+				0
+			],
+			"color": "#f3c77d",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T22:47:53",
+			"meta": {
+				"kind": "sail",
+				"mast": "mizzen",
+				"sail": "gaff",
+				"set": 1
+			}
+		},
+		{
+			"name": "pennant-main",
+			"corners": [
+				{
+					"name": "top",
+					"at": "220.5,70.5,198.5",
+					"pin": true
+				},
+				{
+					"name": "tip",
+					"at": "164.5,70.5,196.5",
+					"pin": false
+				},
+				{
+					"name": "bot",
+					"at": "220.5,70.5,186.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				2
+			],
+			"color": "#ed581a",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T22:47:53",
+			"meta": {
+				"flag": "pennant",
+				"kind": "flag",
+				"mast": "main"
+			}
+		},
+		{
+			"name": "pennant-mizzen",
+			"corners": [
+				{
+					"name": "top",
+					"at": "128.5,70.5,171.5",
+					"pin": true
+				},
+				{
+					"name": "tip",
+					"at": "85.5,70.5,169.5",
+					"pin": false
+				},
+				{
+					"name": "bot",
+					"at": "128.5,70.5,159.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				2
+			],
+			"color": "#ed581a",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T22:47:54",
+			"meta": {
+				"flag": "pennant",
+				"kind": "flag",
+				"mast": "mizzen"
+			}
+		}
+	]
+}
