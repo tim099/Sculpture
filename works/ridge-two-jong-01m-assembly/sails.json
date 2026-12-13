@@ -1,0 +1,240 @@
+{
+	"schema": 3,
+	"wind": [
+		4.5,
+		-1.5,
+		0
+	],
+	"seconds": 3,
+	"sails": [
+		{
+			"name": "main-tanja",
+			"corners": [
+				{
+					"name": "throat",
+					"at": "model:mast-main/yard-main/fore",
+					"pin": true
+				},
+				{
+					"name": "head",
+					"at": "model:mast-main/yard-main/peak",
+					"pin": true
+				},
+				{
+					"name": "clew",
+					"at": "153.5,132.5,124.5",
+					"pin": false
+				},
+				{
+					"name": "tack",
+					"at": "264.5,116.5,75.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				0
+			],
+			"color": "#f1ce87",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T23:48:37",
+			"meta": {
+				"kind": "sail",
+				"mast": "main",
+				"sail": "gaff",
+				"set": 1
+			}
+		},
+		{
+			"name": "fore-tanja",
+			"corners": [
+				{
+					"name": "throat",
+					"at": "model:mast-fore/yard-fore/fore",
+					"pin": true
+				},
+				{
+					"name": "head",
+					"at": "model:mast-fore/yard-fore/peak",
+					"pin": true
+				},
+				{
+					"name": "clew",
+					"at": "271.5,132.5,116.5",
+					"pin": false
+				},
+				{
+					"name": "tack",
+					"at": "369.5,116.5,78.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				0
+			],
+			"color": "#d9a259",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T23:48:37",
+			"meta": {
+				"kind": "sail",
+				"mast": "fore",
+				"sail": "gaff",
+				"set": 2
+			}
+		},
+		{
+			"name": "mizzen-tanja",
+			"corners": [
+				{
+					"name": "throat",
+					"at": "model:mast-mizzen/yard-mizzen/fore",
+					"pin": true
+				},
+				{
+					"name": "head",
+					"at": "model:mast-mizzen/yard-mizzen/peak",
+					"pin": true
+				},
+				{
+					"name": "clew",
+					"at": "49.5,132.5,132.5",
+					"pin": false
+				},
+				{
+					"name": "tack",
+					"at": "138.5,116.5,91.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				0
+			],
+			"color": "#d9a259",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T23:48:38",
+			"meta": {
+				"kind": "sail",
+				"mast": "mizzen",
+				"sail": "gaff",
+				"set": 2
+			}
+		},
+		{
+			"name": "jib",
+			"corners": [
+				{
+					"name": "head",
+					"at": "382.5,120.5,187.5",
+					"pin": true
+				},
+				{
+					"name": "tack",
+					"at": "bowsprit/outer",
+					"pin": true
+				},
+				{
+					"name": "clew",
+					"at": "397,121,92",
+					"pin": false
+				}
+			],
+			"bind": [
+				0
+			],
+			"color": "#e6b875",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T23:48:39",
+			"meta": {
+				"kind": "sail",
+				"mast": "bowsprit",
+				"sail": "staysail",
+				"set": 3
+			}
+		},
+		{
+			"name": "pennant",
+			"corners": [
+				{
+					"name": "top",
+					"at": "244.5,120.5,256.5",
+					"pin": true
+				},
+				{
+					"name": "tip",
+					"at": "181,120.5,253",
+					"pin": false
+				},
+				{
+					"name": "bot",
+					"at": "244.5,120.5,242.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				2
+			],
+			"color": "#a92a18",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T23:48:40",
+			"meta": {
+				"flag": "pennant",
+				"kind": "flag",
+				"mast": "main"
+			}
+		},
+		{
+			"name": "aft-pennant",
+			"corners": [
+				{
+					"name": "top",
+					"at": "120.5,120.5,207.5",
+					"pin": true
+				},
+				{
+					"name": "tip",
+					"at": "73,120.5,206",
+					"pin": false
+				},
+				{
+					"name": "bot",
+					"at": "120.5,120.5,196.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				2
+			],
+			"color": "#108076",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T23:48:41",
+			"meta": {
+				"flag": "pennant",
+				"kind": "flag",
+				"mast": "mizzen"
+			}
+		}
+	]
+}
