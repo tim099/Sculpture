@@ -1,0 +1,113 @@
+{
+	"schema": 3,
+	"ropes": [
+		{
+			"name": "main-lateen.halyard",
+			"from": "mast-main/calcet",
+			"to": "model:mast-main/yard-main/sling",
+			"color": "#a37e4d",
+			"thickness": 0.37,
+			"slack": 1.02,
+			"enabled": true,
+			"group": "running/halyards",
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T22:24:57",
+			"meta": {
+				"kind": "halyard",
+				"sail": "main-lateen"
+			}
+		},
+		{
+			"name": "shroud-P",
+			"from": "hull/chain-P",
+			"to": "mast-main/calcet",
+			"color": "#36251c",
+			"thickness": 0.31,
+			"slack": 1,
+			"enabled": true,
+			"group": "standing/shrouds",
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T22:24:57"
+		},
+		{
+			"name": "shroud-S",
+			"from": "hull/chain-S",
+			"to": "mast-main/calcet",
+			"color": "#36251c",
+			"thickness": 0.31,
+			"slack": 1,
+			"enabled": true,
+			"group": "standing/shrouds",
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T22:24:57"
+		},
+		{
+			"name": "forestay",
+			"from": "mast-main/calcet",
+			"to": "hull/stem",
+			"color": "#36251c",
+			"thickness": 0.32,
+			"slack": 1,
+			"enabled": true,
+			"group": "standing/stays",
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T22:24:58"
+		},
+		{
+			"name": "main-lateen.tack",
+			"from": "sail:main-lateen/tack",
+			"to": "hull/tack",
+			"color": "#ad8556",
+			"thickness": 0.37,
+			"slack": 1.02,
+			"enabled": true,
+			"group": "running/tacks",
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T22:24:59",
+			"meta": {
+				"kind": "tack",
+				"sail": "main-lateen"
+			}
+		},
+		{
+			"name": "main-lateen.sheet-P",
+			"from": "sail:main-lateen/clew",
+			"to": "hull/sheet-P",
+			"color": "#ad8556",
+			"thickness": 0.37,
+			"slack": 1.02,
+			"enabled": true,
+			"group": "running/sheets",
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T22:24:59",
+			"meta": {
+				"kind": "sheet",
+				"sail": "main-lateen"
+			}
+		},
+		{
+			"name": "main-lateen.sheet-S",
+			"from": "sail:main-lateen/clew",
+			"to": "hull/sheet-S",
+			"color": "#ad8556",
+			"thickness": 0.37,
+			"slack": 1.02,
+			"enabled": true,
+			"group": "running/sheets",
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-13T22:24:59",
+			"meta": {
+				"kind": "sheet",
+				"sail": "main-lateen"
+			}
+		}
+	],
+	"groups": []
+}
