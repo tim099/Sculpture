@@ -294,6 +294,9 @@ def coastal_fort():
     return {'key': 'fort', 'mpv': 0.2,
             'title': '海岸堡壘（D 形砲塔：五個砲眼與五門 12 磅砲、拱頂彈藥室、外掛石梯；短幕牆、崗亭、旗杆；0.2 m／格）',
             'use': 'coastal-fort', 'lot': (26, 15), 'M': M, 'style': 'common', 'flags': flags,
+            # 水上擺法（TASK-1563；Tim 2026-12-14「樓梯應該對著海堤(連接上)」）：堡壘站在海堤外的水裡、城門與石梯那一面（+y）朝堤；
+            #   wall back ＝ 接堤的是模型 +y 那一面（遊戲轉 180°）、wallin ＝ +y 那一頭有幾公尺落在堤面上（gorge 牆以外的門前平台、石階、石梯腳：Y − BACK 格）、deckz 0 ＝ 模型 z 0 對齊堤面
+            'meta': {'deckz': 0, 'wall': 'back', 'wallin': round((Y - BACK) * 0.2, 1)},
             'layers': {'body': '塔身、基座、幕牆、石梯、旗杆', 'rampart': '砲台平台與胸牆（甲板）', 'curtain': '幕牆步道與崗亭（甲板）', 'magazine': '彈藥室'},
             'layer_meta': {'rampart': {'kind': 'deck', 'deck': 'battery', 'level': 1, 'name': '砲台', 'floor': '%d:%d,%d:%d' % (cx - R, ZP, cx + R, ZP), 'thick': 4, 'material': 'stone'},
                            'curtain': {'kind': 'deck', 'deck': 'wall', 'level': 1, 'name': '幕牆步道', 'floor': '%d:%d,%d:%d' % (wx0, WALK, X - 1, WALK), 'thick': 1, 'material': 'stone'},
