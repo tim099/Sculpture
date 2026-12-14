@@ -1,0 +1,422 @@
+{
+ "root": "apex-one-coastal-02m",
+ "works": {
+  "apex-one-coastal-02m-fort": {
+   "anchors": {
+    "door": [
+     40,
+     53,
+     5
+    ],
+    "flag": [
+     17,
+     46,
+     62
+    ],
+    "flag-bottom": [
+     18,
+     46,
+     54
+    ],
+    "flag-top": [
+     18,
+     46,
+     61
+    ],
+    "lot-0": [
+     0,
+     0,
+     0
+    ]
+   },
+   "expect": "apex-one-coastal-02m-fort.composite.txt",
+   "flags": [
+    {
+     "bind": "0",
+     "color": 255,
+     "corners": "flag-top|flag-bottom|34,46,54|34,46,61",
+     "free": "2,3",
+     "meta": {
+      "flag": "ensign",
+      "kind": "flag",
+      "pattern": "white"
+     },
+     "name": "flag"
+    }
+   ],
+   "links": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "meta": {
+      "base": 4,
+      "kind": "building",
+      "lot": "26,15",
+      "style": "common",
+      "use": "coastal-fort",
+      "variant": "a"
+     },
+     "mirror": "",
+     "name": "塔身、基座、幕牆、石梯、旗杆",
+     "recolor": {},
+     "source": "apex-one-coastal-02m-fort-body",
+     "turn": 0
+    },
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "meta": {
+      "deck": "battery",
+      "floor": "5:30,75:30",
+      "kind": "deck",
+      "level": 1,
+      "material": "stone",
+      "name": "砲台",
+      "thick": 4
+     },
+     "mirror": "",
+     "name": "砲台平台與胸牆（甲板）",
+     "recolor": {},
+     "source": "apex-one-coastal-02m-fort-rampart",
+     "turn": 0
+    },
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "meta": {
+      "deck": "wall",
+      "floor": "71:20,129:20",
+      "kind": "deck",
+      "level": 1,
+      "material": "stone",
+      "name": "幕牆步道",
+      "thick": 1
+     },
+     "mirror": "",
+     "name": "幕牆步道與崗亭（甲板）",
+     "recolor": {},
+     "source": "apex-one-coastal-02m-fort-curtain",
+     "turn": 0
+    },
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "meta": {
+      "kind": "magazine",
+      "material": "stone",
+      "pos": "mid",
+      "powder_lb": 400
+     },
+     "mirror": "",
+     "name": "彈藥室",
+     "recolor": {},
+     "source": "apex-one-coastal-02m-fort-magazine",
+     "turn": 0
+    }
+   ],
+   "mask": null,
+   "models": [],
+   "mpv": 0.2,
+   "order": 2,
+   "size": [
+    130,
+    75,
+    72
+   ],
+   "tags": "building,common",
+   "title": "海岸堡壘（D 形砲塔：五個砲眼與五門 12 磅砲、拱頂彈藥室、外掛石梯；短幕牆、崗亭、旗杆；0.2 m／格）"
+  },
+  "apex-one-coastal-02m-fort-body": {
+   "anchors": {},
+   "links": [],
+   "mask": "apex-one-coastal-02m-fort-body.vox.txt",
+   "models": [],
+   "mpv": 0.2,
+   "order": 1,
+   "size": [
+    130,
+    75,
+    72
+   ],
+   "tags": "sub",
+   "title": "海岸堡壘｜塔身、基座、幕牆、石梯、旗杆"
+  },
+  "apex-one-coastal-02m-fort-curtain": {
+   "anchors": {},
+   "links": [],
+   "mask": "apex-one-coastal-02m-fort-curtain.vox.txt",
+   "models": [],
+   "mpv": 0.2,
+   "order": 1,
+   "size": [
+    130,
+    75,
+    72
+   ],
+   "tags": "sub",
+   "title": "海岸堡壘｜幕牆步道與崗亭（甲板）"
+  },
+  "apex-one-coastal-02m-fort-magazine": {
+   "anchors": {
+    "blast": [
+     40,
+     42,
+     10
+    ],
+    "door": [
+     40,
+     52,
+     5
+    ]
+   },
+   "links": [],
+   "mask": "apex-one-coastal-02m-fort-magazine.vox.txt",
+   "models": [
+    {
+     "at": [
+      25,
+      40,
+      5
+     ],
+     "meta": {
+      "kind": "powder",
+      "powder_lb": 100
+     },
+     "name": "火藥桶-1",
+     "pivot": [
+      11,
+      11,
+      0
+     ],
+     "scale": [
+      0.1,
+      0.1,
+      0.1
+     ],
+     "source": "basecamp-frigate-constitution-01m-powder-barrel"
+    },
+    {
+     "at": [
+      29,
+      40,
+      5
+     ],
+     "meta": {
+      "kind": "powder",
+      "powder_lb": 100
+     },
+     "name": "火藥桶-2",
+     "pivot": [
+      11,
+      11,
+      0
+     ],
+     "scale": [
+      0.1,
+      0.1,
+      0.1
+     ],
+     "source": "basecamp-frigate-constitution-01m-powder-barrel"
+    },
+    {
+     "at": [
+      51,
+      40,
+      5
+     ],
+     "meta": {
+      "kind": "powder",
+      "powder_lb": 100
+     },
+     "name": "火藥桶-3",
+     "pivot": [
+      11,
+      11,
+      0
+     ],
+     "scale": [
+      0.1,
+      0.1,
+      0.1
+     ],
+     "source": "basecamp-frigate-constitution-01m-powder-barrel"
+    },
+    {
+     "at": [
+      55,
+      40,
+      5
+     ],
+     "meta": {
+      "kind": "powder",
+      "powder_lb": 100
+     },
+     "name": "火藥桶-4",
+     "pivot": [
+      11,
+      11,
+      0
+     ],
+     "scale": [
+      0.1,
+      0.1,
+      0.1
+     ],
+     "source": "basecamp-frigate-constitution-01m-powder-barrel"
+    }
+   ],
+   "mpv": 0.2,
+   "order": 1,
+   "size": [
+    130,
+    75,
+    72
+   ],
+   "tags": "sub",
+   "title": "海岸堡壘｜彈藥室"
+  },
+  "apex-one-coastal-02m-fort-rampart": {
+   "anchors": {},
+   "links": [],
+   "mask": "apex-one-coastal-02m-fort-rampart.vox.txt",
+   "models": [
+    {
+     "at": [
+      20.0,
+      30.5,
+      30
+     ],
+     "meta": {
+      "gun": "12l",
+      "kind": "gun"
+     },
+     "name": "砲1",
+     "pivot": [
+      9.5,
+      31.0,
+      0
+     ],
+     "rotate": [
+      0,
+      0,
+      108
+     ],
+     "source": "summit-stormkaap-01m-gun-12l"
+    },
+    {
+     "at": [
+      27.7,
+      20.0,
+      30
+     ],
+     "meta": {
+      "gun": "12l",
+      "kind": "gun"
+     },
+     "name": "砲2",
+     "pivot": [
+      9.5,
+      31.0,
+      0
+     ],
+     "rotate": [
+      0,
+      0,
+      144
+     ],
+     "source": "summit-stormkaap-01m-gun-12l"
+    },
+    {
+     "at": [
+      40.0,
+      16.0,
+      30
+     ],
+     "meta": {
+      "gun": "12l",
+      "kind": "gun"
+     },
+     "name": "砲3",
+     "pivot": [
+      9.5,
+      31.0,
+      0
+     ],
+     "rotate": [
+      0,
+      0,
+      180
+     ],
+     "source": "summit-stormkaap-01m-gun-12l"
+    },
+    {
+     "at": [
+      52.3,
+      20.0,
+      30
+     ],
+     "meta": {
+      "gun": "12l",
+      "kind": "gun"
+     },
+     "name": "砲4",
+     "pivot": [
+      9.5,
+      31.0,
+      0
+     ],
+     "rotate": [
+      0,
+      0,
+      216
+     ],
+     "source": "summit-stormkaap-01m-gun-12l"
+    },
+    {
+     "at": [
+      60.0,
+      30.5,
+      30
+     ],
+     "meta": {
+      "gun": "12l",
+      "kind": "gun"
+     },
+     "name": "砲5",
+     "pivot": [
+      9.5,
+      31.0,
+      0
+     ],
+     "rotate": [
+      0,
+      0,
+      252
+     ],
+     "source": "summit-stormkaap-01m-gun-12l"
+    }
+   ],
+   "mpv": 0.2,
+   "order": 1,
+   "size": [
+    130,
+    75,
+    72
+   ],
+   "tags": "sub",
+   "title": "海岸堡壘｜砲台平台與胸牆（甲板）"
+  }
+ }
+}
