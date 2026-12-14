@@ -1,0 +1,163 @@
+{
+	"schema": 3,
+	"wind": [
+		4.5,
+		-1.5,
+		0
+	],
+	"seconds": 3,
+	"sails": [
+		{
+			"name": "main-tanja",
+			"corners": [
+				{
+					"name": "throat",
+					"at": "model:mast-main/yard-main/fore",
+					"pin": true
+				},
+				{
+					"name": "head",
+					"at": "model:mast-main/yard-main/peak",
+					"pin": true
+				},
+				{
+					"name": "clew",
+					"at": "122.5,90.5,108.5",
+					"pin": false
+				},
+				{
+					"name": "tack",
+					"at": "220.5,76.5,66.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				0
+			],
+			"color": "#f1ce87",
+			"res": 0,
+			"fullness": 1.035,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-14T09:13:08",
+			"meta": {
+				"kind": "sail",
+				"mast": "main",
+				"sail": "gaff",
+				"set": 1
+			}
+		},
+		{
+			"name": "mizzen-tanja",
+			"corners": [
+				{
+					"name": "throat",
+					"at": "model:mast-mizzen/yard-mizzen/fore",
+					"pin": true
+				},
+				{
+					"name": "head",
+					"at": "model:mast-mizzen/yard-mizzen/peak",
+					"pin": true
+				},
+				{
+					"name": "clew",
+					"at": "36.5,90.5,90.5",
+					"pin": false
+				},
+				{
+					"name": "tack",
+					"at": "104.5,76.5,59.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				0
+			],
+			"color": "#d9a259",
+			"res": 0,
+			"fullness": 1.035,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-14T09:13:09",
+			"meta": {
+				"kind": "sail",
+				"mast": "mizzen",
+				"sail": "gaff",
+				"set": 2
+			}
+		},
+		{
+			"name": "pennant",
+			"corners": [
+				{
+					"name": "top",
+					"at": "207.5,80.5,201.5",
+					"pin": true
+				},
+				{
+					"name": "tip",
+					"at": "158,80.5,200",
+					"pin": false
+				},
+				{
+					"name": "bot",
+					"at": "207.5,80.5,192.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				2
+			],
+			"color": "#137e81",
+			"res": 0,
+			"fullness": 1.035,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-14T09:13:09",
+			"meta": {
+				"flag": "pennant",
+				"kind": "flag",
+				"mast": "main"
+			}
+		},
+		{
+			"name": "aft-pennant",
+			"corners": [
+				{
+					"name": "top",
+					"at": "93.5,80.5,149.5",
+					"pin": true
+				},
+				{
+					"name": "tip",
+					"at": "57,80.5,150",
+					"pin": false
+				},
+				{
+					"name": "bot",
+					"at": "93.5,80.5,142.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				2
+			],
+			"color": "#bb4126",
+			"res": 0,
+			"fullness": 1.035,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-14T09:13:09",
+			"meta": {
+				"flag": "pennant",
+				"kind": "flag",
+				"mast": "mizzen"
+			}
+		}
+	]
+}

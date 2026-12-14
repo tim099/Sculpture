@@ -1,0 +1,82 @@
+{
+	"schema": 3,
+	"wind": [
+		4.5,
+		-1.5,
+		0
+	],
+	"seconds": 3,
+	"sails": [
+		{
+			"name": "main-lateen",
+			"corners": [
+				{
+					"name": "tack",
+					"at": "model:mast-main/yard-main/fore",
+					"pin": true
+				},
+				{
+					"name": "head",
+					"at": "model:mast-main/yard-main/peak",
+					"pin": true
+				},
+				{
+					"name": "clew",
+					"at": "50.5,55.5,17.5",
+					"pin": false
+				}
+			],
+			"bind": [
+				0
+			],
+			"color": "#ed813c",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-14T10:14:50",
+			"meta": {
+				"kind": "sail",
+				"mast": "main",
+				"sail": "gaff",
+				"set": 1
+			}
+		},
+		{
+			"name": "pennant",
+			"corners": [
+				{
+					"name": "top",
+					"at": "97.5,50.5,70.5",
+					"pin": true
+				},
+				{
+					"name": "tip",
+					"at": "74.5,50.5,69.5",
+					"pin": false
+				},
+				{
+					"name": "bot",
+					"at": "97.5,50.5,66.5",
+					"pin": true
+				}
+			],
+			"bind": [
+				2
+			],
+			"color": "#00bba4",
+			"res": 0,
+			"fullness": 1.055,
+			"enabled": true,
+			"note": "",
+			"persona": "ridge-two",
+			"created_at": "2026-12-14T10:14:51",
+			"meta": {
+				"flag": "pennant",
+				"kind": "flag",
+				"mast": "main"
+			}
+		}
+	]
+}
